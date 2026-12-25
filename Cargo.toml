@@ -1,6 +1,6 @@
 [package]
 name = "yesvgmap"
-version = "0.8.9"
+version = "0.8.10"
 license = "WTFPL"
 authors = ["Josh Stoik <josh@blobfolio.com>"]
 edition = "2024"
@@ -79,7 +79,7 @@ svg = "=0.18.0"
 write_atomic = "0.9.*"
 
 [dependencies.fyi_msg]
-version = "2.7.*"
+version = "2.8.*"
 features = [ "fitted" ]
 
 [profile.release]
